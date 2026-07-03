@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="REKA Guide Hub icon">
+  <rect width="64" height="64" rx="14" fill="#17251d"/>
+  <path d="M18 41h28l-3-18H21l-3 18Z" fill="#d78c3f"/>
+  <path d="M16 24 32 12l16 12H16Z" fill="#8b3546"/>
+  <path d="M26 41v9M38 41v9M23 50h8M35 50h8" stroke="#f5f2eb" stroke-width="4" stroke-linecap="round"/>
+</svg>
