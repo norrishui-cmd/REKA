@@ -19,6 +19,8 @@ The site should not behave like a pure wiki at launch. It should start as a cura
 - Map and exploration checklist for villages, forests, landmarks, resources, animals, and hidden containers.
 - Early Access patch tracker so visitors can trust whether a guide is current.
 - FAQ pages targeting search queries such as "REKA beginner guide", "REKA crafting recipes", and "how to build a bigger hut in REKA".
+- Troubleshooting pages for stuck quests, unclear progression gates, hut building issues, resource confusion, and achievement cleanup.
+- URL architecture that maps each player need to one full page rather than thin keyword pages.
 
 ## User needs translated into site sections
 
@@ -41,6 +43,8 @@ Launch pages:
 - REKA quest choices and consequences
 - REKA map and locations
 - REKA animals and companions
+- REKA achievements
+- REKA troubleshooting
 - REKA Early Access updates
 
 Each future page should include:

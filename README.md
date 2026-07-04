@@ -8,6 +8,8 @@ Static English guide-site starter for **REKA**, designed for GitHub Pages deploy
 - Beginner route, crafting tracker, hut-building checklist, quest guide format, exploration checklist, FAQ, and SEO roadmap
 - Searchable resource table with plain JavaScript
 - Open Graph metadata, favicon, `404.html`, `.nojekyll`, and GitHub Pages workflow
+- High-quality guide URLs for beginner progression, hut building, crafting, quests, map exploration, animals, achievements, troubleshooting, and Early Access updates
+- `sitemap.xml`, `robots.txt`, and a Chinese content-planning brief
 - No build step and no external runtime dependencies
 
 ## Deploy to GitHub Pages
@@ -34,6 +36,18 @@ Useful official/public references to keep handy when updating content:
 
 - Steam store page: https://store.steampowered.com/app/1737870/REKA/
 - Official site: https://reka-game.com/
+
+## Included guide URLs
+
+- `/guides/beginner-guide.html`
+- `/guides/hut-building.html`
+- `/guides/crafting-and-resources.html`
+- `/guides/quests-and-choices.html`
+- `/guides/map-and-exploration.html`
+- `/guides/animals-and-companions.html`
+- `/guides/achievements.html`
+- `/guides/troubleshooting.html`
+- `/guides/early-access-updates.html`
 
 ## Content maintenance
 

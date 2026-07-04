@@ -222,12 +222,15 @@ h3 {
 }
 
 .feature-list span,
-.roadmap-grid span {
+.roadmap-grid span,
+.roadmap-grid a {
   padding: 14px 16px;
   border-left: 4px solid var(--amber);
   background: var(--panel);
   box-shadow: 0 1px 0 var(--line);
   font-weight: 700;
+  color: inherit;
+  text-decoration: none;
 }
 
 .cards-section h2,
@@ -433,6 +436,74 @@ summary {
 .site-footer p {
   max-width: 980px;
   margin: 0 auto 8px;
+}
+
+.guide-main {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: clamp(42px, 7vw, 88px) 0;
+}
+
+.guide-hero {
+  padding: clamp(38px, 7vw, 76px) clamp(16px, 4vw, 56px);
+  background: var(--forest);
+  color: #fff7e8;
+}
+
+.guide-hero > div {
+  width: min(980px, 100%);
+  margin: 0 auto;
+}
+
+.guide-hero h1 {
+  max-width: 12ch;
+  font-size: clamp(2.7rem, 7vw, 6rem);
+}
+
+.guide-hero p {
+  max-width: 760px;
+  color: #f6ead6;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  margin-bottom: 18px;
+  color: #f0ba70;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.quick-answer,
+.content-box {
+  margin: 24px 0;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.guide-main h2 {
+  margin: 42px 0 12px;
+  font-size: clamp(1.8rem, 3.4vw, 2.7rem);
+}
+
+.guide-main h3 {
+  margin-top: 28px;
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.meta-row span {
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 247, 232, 0.35);
+  border-radius: 999px;
+  color: #fff7e8;
+  font-size: 0.9rem;
 }
 
 .small {
